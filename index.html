@@ -3,90 +3,308 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#080e1b">
-  <meta name="description" content="Portfolio Fahri Faqih — Visual Designer & Photographer. Kumpulan karya desain, fotografi, dan media visual.">
-  <title>Fahri Faqih Ari Fadhel — Visual Designer,Photographer & Web Ai Dev</title>
+  <meta name="theme-color" content="#070d19">
+  <meta name="description" content="Portfolio Fahri Faqih Ari Fadhel — Visual Designer, Photographer & AI Web Developer. Lulusan SMK NU Bahrul Ulum (2026).">
+  <title>Fahri Faqih Ari Fadhel — Visual Designer, Photographer &amp; AI Web Dev</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
-  <nav class="navbar">
-    <a class="logo" href="#home"><span class="logo-mark">F.</span><span>FAHRI FAQIH</span></a>
-    <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
-    <ul class="nav-links">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="page-glow glow-one" aria-hidden="true"></div>
+  <div class="page-glow glow-two" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <a class="logo" href="#home">
+      <span class="logo-mark">F.</span>
+      <span>FAHRI FAQIH</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primary-nav">
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links" id="primary-nav">
       <li><a href="#home" class="nav-link active">Home</a></li>
       <li><a href="#about" class="nav-link">About</a></li>
       <li><a href="#skills" class="nav-link">Expertise</a></li>
       <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-      <li><a href="#contact" class="nav-contact">Let’s Talk <span>↗</span></a></li>
+      <li><a href="#contact" class="nav-contact">Let’s Talk <span aria-hidden="true">↗</span></a></li>
     </ul>
-  </nav>
+  </header>
 
   <main>
     <section id="home" class="hero section-wrap">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR CREATIVE PROJECTS</div>
+        <div class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          AVAILABLE FOR CREATIVE PROJECTS
+        </div>
         <p class="hero-kicker">HALO, SAYA</p>
         <h1>Fahri Faqih<br><span>Ari Fadhel.</span></h1>
-        <h2>Visual Designer <i>&</i> Photographer</h2>
-        <p class="hero-description">Saya menciptakan karya visual yang memadukan ide, cerita, dan detail. Berfokus pada desain grafis, fotografi, serta eksplorasi visual.</p>
+        <h2>Visual Designer, Photographer <span class="amp">&amp;</span> AI Web Dev</h2>
+        <p class="hero-description">
+          Saya menciptakan karya visual dan pengalaman web modern yang memadukan ide, cerita, dan detail—mulai dari desain grafis, fotografi, hingga eksplorasi web berbasis AI.
+        </p>
         <div class="hero-actions">
-          <a href="#portfolio" class="btn btn-primary">Jelajahi Karya <span>↗</span></a>
-          <a href="#about" class="text-link">Kenali saya <span>↓</span></a>
+          <a href="#portfolio" class="btn btn-primary">
+            Jelajahi Karya
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+          <a href="#about" class="text-link">Kenali saya <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-meta"><span>BASED IN INDONESIA</span><span class="meta-line"></span><span>DESIGN · PHOTO · VISUAL</span></div>
+        <div class="hero-meta">
+          <span>BASED IN INDONESIA</span>
+          <span class="meta-line" aria-hidden="true"></span>
+          <span>DESIGN · PHOTO · AI WEB DEV</span>
+        </div>
       </div>
-      <div class="hero-art" aria-label="Dekorasi visual portfolio">
-        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
-        <div class="art-card card-back"><span>VISUAL<br>STORYTELLING</span><b>02 / 06</b></div>
-        <div class="art-card card-front"><div class="art-cross">✳</div><span class="art-small">CREATIVE<br>PORTFOLIO</span><strong>MAKE<br>IT<br><em>MATTER.</em></strong><div class="art-bottom"><span>FF — 2026</span><span>✦</span></div></div>
-        <div class="art-caption">SELECTED WORKS <span>✳</span></div>
+
+      <div class="hero-art" aria-label="Showcase karya acak portfolio">
+        <div class="art-orbit orbit-a" aria-hidden="true"></div>
+        <div class="art-orbit orbit-b" aria-hidden="true"></div>
+        <div class="art-card card-back" id="heroCardBack" aria-hidden="true">
+          <img class="art-card-img" id="heroCardBackImg" src="" alt="" hidden>
+          <div class="art-card-scrim"></div>
+          <span class="art-card-label" id="heroCardBackCat">VISUAL<br>STORYTELLING</span>
+          <div class="card-back-foot">
+            <b id="heroCardBackTitle">02 / 06</b>
+            <span>ARCHIVE</span>
+          </div>
+        </div>
+        <div class="art-card card-front" id="heroCardFront">
+          <img class="art-card-img" id="heroCardFrontImg" src="" alt="Karya pilihan Fahri Faqih" hidden>
+          <div class="art-card-scrim"></div>
+          <div class="art-front-top">
+            <svg class="art-spark" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg>
+            <span class="art-badge" id="heroCardFrontBadge">DKV · 2026</span>
+          </div>
+          <div class="art-front-body" id="heroCardFrontFallback">
+            <span class="art-small">CREATIVE<br>PORTFOLIO</span>
+            <strong>MAKE<br>IT<br><em>MATTER.</em></strong>
+          </div>
+          <div class="art-bottom">
+            <span id="heroCardFrontTitle">FF — SELECTED</span>
+            <span>✦</span>
+          </div>
+        </div>
+        <div class="art-caption">RANDOM FEATURED <span aria-hidden="true">✳</span></div>
       </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+
+      <a class="scroll-cue" href="#about">
+        <span class="scroll-line" aria-hidden="true"></span>
+        SCROLL TO EXPLORE
+      </a>
     </section>
 
-    <section id="about" class="section-wrap content-section">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Ide yang baik,<br><span>visual yang bermakna.</span></h2></div>
+    <section id="about" class="section-wrap content-section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>Ide yang baik,<br><span>visual yang bermakna.</span></h2>
+      </div>
       <div class="about-grid">
-        <p class="about-lead">Saya adalah siswa Desain Komunikasi Visual yang tertarik pada dunia desain grafis, fotografi, dan industri kreatif.</p>
-        <div class="about-detail"><p>Saya senang mengeksplorasi cara menyampaikan pesan melalui visual yang menarik, rapi, dan memiliki karakter. Bagi saya, setiap karya punya cerita yang layak untuk ditampilkan.</p><a href="#contact" class="inline-link">Mari terhubung <span>↗</span></a></div>
+        <div class="about-lead-col">
+          <p class="about-lead">
+            Saya lulusan SMK NU Bahrul Ulum (2026) jurusan Desain Komunikasi Visual yang berfokus pada desain grafis, fotografi, dan pengembangan web berbasis AI.
+          </p>
+          <div class="about-tags">
+            <span>SMK NU Bahrul Ulum · 2026</span>
+            <span>Desain Komunikasi Visual</span>
+            <span>AI Web Developer</span>
+            <span>Visual Storytelling</span>
+          </div>
+        </div>
+        <div class="about-detail">
+          <p>
+            Saya senang mengeksplorasi cara menyampaikan pesan melalui visual yang menarik, rapi, dan berkarakter. Selain dunia desain dan fotografi, saya juga tertarik membangun website interaktif dengan bantuan teknologi AI agar ide kreatif dapat hadir langsung secara digital.
+          </p>
+          <div class="about-links-row">
+            <a href="#contact" class="inline-link">Mari terhubung <span aria-hidden="true">↗</span></a>
+            <a href="https://pahriixski.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-link">Linktree &amp; Sosmed <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="skills" class="section-wrap content-section">
-      <div class="section-heading row-heading"><div><p class="eyebrow">02 / WHAT I DO</p><h2>Creative <span>expertise.</span></h2></div><p class="heading-note">Hal yang saya sukai<br>dan terus kembangkan.</p></div>
+    <section id="skills" class="section-wrap content-section reveal">
+      <div class="section-heading row-heading">
+        <div>
+          <p class="eyebrow">02 / WHAT I DO</p>
+          <h2>Creative <span>expertise.</span></h2>
+        </div>
+        <p class="heading-note">Bidang yang saya tekuni<br>dan terus kembangkan.</p>
+      </div>
+
       <div class="skills-grid">
-        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">✳</div><h3>Graphic Design</h3><p>Mengolah ide menjadi komposisi visual yang komunikatif dan berkarakter.</p><span class="skill-arrow">↗</span></article>
-        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">◉</div><h3>Photography</h3><p>Merekam momen dan sudut pandang melalui pendekatan visual yang kuat.</p><span class="skill-arrow">↗</span></article>
-        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">▤</div><h3>Printing Design</h3><p>Menyiapkan desain untuk kebutuhan cetak dengan perhatian pada detail.</p><span class="skill-arrow">↗</span></article>
-        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">▷</div><h3>Video Editing</h3><p>Menyusun elemen visual menjadi cerita yang lebih hidup dan terarah.</p><span class="skill-arrow">↗</span></article>
+        <article class="skill-card">
+          <div class="skill-top">
+            <span class="skill-number">01</span>
+            <span class="skill-tag">BRAND &amp; LAYOUT</span>
+          </div>
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Mengolah ide menjadi komposisi visual yang komunikatif, rapi, dan berkarakter.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <span class="skill-number">02</span>
+            <span class="skill-tag">MOMENT &amp; LIGHT</span>
+          </div>
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+          </div>
+          <h3>Photography</h3>
+          <p>Merekam momen dan sudut pandang melalui pendekatan visual yang kuat dan bercerita.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <span class="skill-number">03</span>
+            <span class="skill-tag">PRINT READY</span>
+          </div>
+          <div class="skill-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h3>Printing Design</h3>
+          <p>Menyiapkan desain untuk kebutuhan cetak dengan perhatian penuh pada presisi dan detail.</p>
+        </article>
+
       </div>
     </section>
 
-    <section id="portfolio" class="section-wrap content-section portfolio-section">
-      <div class="section-heading row-heading"><div><p class="eyebrow">03 / SELECTED WORKS</p><h2>My <span>portfolio.</span></h2></div><p class="heading-note">Kumpulan proses, eksplorasi,<br>dan hasil karya visual.</p></div>
-      <div class="portfolio-toolbar"><p>SELECTED PROJECTS <span id="projectCount">—</span></p><div class="filter" role="group" aria-label="Filter project">
-        <button class="active" data-category="Semua">All works</button><button data-category="Desain">Design</button><button data-category="Fotografi">Photography</button><button data-category="Video">Video</button>
-      </div></div>
-      <div id="projects" class="projects-grid"><div class="loading-state"><span class="loader"></span><p>Menyiapkan karya...</p></div></div>
+    <section id="portfolio" class="section-wrap content-section portfolio-section reveal">
+      <div class="section-heading row-heading">
+        <div>
+          <p class="eyebrow">03 / SELECTED WORKS</p>
+          <h2>My <span>portfolio.</span></h2>
+        </div>
+        <p class="heading-note">Kumpulan proses, eksplorasi,<br>dan hasil karya visual.</p>
+      </div>
+
+      <div class="portfolio-toolbar">
+        <p class="project-counter">SELECTED PROJECTS <span id="projectCount">—</span></p>
+        <div class="filter" role="group" aria-label="Filter kategori project">
+          <button type="button" class="active" data-category="Semua">All works</button>
+          <button type="button" data-category="Desain">Design</button>
+          <button type="button" data-category="Fotografi">Photography</button>
+          <button type="button" data-category="Web AI">Web AI</button>
+        </div>
+      </div>
+
+      <div id="projects" class="projects-grid">
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-media"></div>
+          <div class="skeleton-body">
+            <span class="skeleton-line short"></span>
+            <span class="skeleton-line title"></span>
+            <span class="skeleton-line"></span>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-media"></div>
+          <div class="skeleton-body">
+            <span class="skeleton-line short"></span>
+            <span class="skeleton-line title"></span>
+            <span class="skeleton-line"></span>
+          </div>
+        </div>
+        <div class="skeleton-card" aria-hidden="true">
+          <div class="skeleton-media"></div>
+          <div class="skeleton-body">
+            <span class="skeleton-line short"></span>
+            <span class="skeleton-line title"></span>
+            <span class="skeleton-line"></span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="section-wrap contact-section">
-      <p class="eyebrow">04 / GET IN TOUCH</p><h2>Punya ide menarik?<br><span>Mari wujudkan bersama.</span></h2>
-      <p class="contact-intro">Terbuka untuk obrolan, kolaborasi, maupun project kreatif.</p>
+    <section id="contact" class="section-wrap contact-section reveal">
+      <div class="contact-header">
+        <p class="eyebrow">04 / GET IN TOUCH</p>
+        <h2>Punya ide menarik?<br><span>Mari wujudkan bersama.</span></h2>
+        <p class="contact-intro">Terbuka untuk obrolan kreatif, kolaborasi, maupun pengerjaan project visual dan web.</p>
+      </div>
+
       <div class="contact-links">
-        <a href="mailto:iampahri13@gmail.com" class="contact-link"><span class="contact-icon">✉</span><span><small>EMAIL</small><strong>iampahri13@gmail.com</strong></span><b>↗</b></a>
-        <a href="https://instagram.com/fahrifq_" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-icon">◎</span><span><small>INSTAGRAM</small><strong>@fahrifq_</strong></span><b>↗</b></a>
-        <a href="https://wa.me/6285113652711" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-icon">◌</span><span><small>WHATSAPP</small><strong>0851 1365 2711</strong></span><b>↗</b></a>
+        <a href="mailto:iampahri13@gmail.com" class="contact-link">
+          <span class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </span>
+          <span class="contact-text">
+            <small>EMAIL</small>
+            <strong>iampahri13@gmail.com</strong>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a href="https://instagram.com/fahrifq_" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <span class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </span>
+          <span class="contact-text">
+            <small>INSTAGRAM</small>
+            <strong>@fahrifq_</strong>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a href="https://wa.me/6285113652711" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <span class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </span>
+          <span class="contact-text">
+            <small>WHATSAPP</small>
+            <strong>0851 1365 2711</strong>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a href="https://pahriixski.vercel.app" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <span class="contact-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <span class="contact-text">
+            <small>SOCIAL HUB · LINKTREE</small>
+            <strong>pahriixski.vercel.app</strong>
+          </span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><a class="logo" href="#home"><span class="logo-mark">F.</span><span>FAHRI FAQIH</span></a><p>Designed with intention. © <span id="year">2026</span> Fahri Faqih.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
-  <div id="lightbox" class="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Tutup gambar">×</button><img id="lightbox-img" alt="Preview project"><p id="lightbox-caption"></p></div>
+  <footer class="footer">
+    <div class="footer-inner section-wrap">
+      <a class="logo" href="#home">
+        <span class="logo-mark">F.</span>
+        <span>FAHRI FAQIH</span>
+      </a>
+      <p>Designed with intention. &copy; <span id="year">2026</span> Fahri Faqih.</p>
+      <a href="#home" class="back-top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-panel">
+      <button class="lightbox-close" type="button" aria-label="Tutup preview">&times;</button>
+      <div class="lightbox-media">
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="Karya sebelumnya">&#8592;</button>
+        <img id="lightbox-img" src="" alt="Preview project">
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="Karya berikutnya">&#8594;</button>
+      </div>
+      <div class="lightbox-meta">
+        <span id="lightbox-category" class="lightbox-category"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+        <a id="lightbox-link" class="lightbox-demo-btn" href="#" target="_blank" rel="noopener noreferrer" hidden>Kunjungi Website <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="supabase.js"></script>
